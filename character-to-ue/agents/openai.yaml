@@ -1,0 +1,4 @@
+interface:
+  display_name: "角色建模与 UE 交付"
+  short_description: "从角色概念、雕刻和材质，到骨骼绑定、动作制作与 UE 实机验收"
+  default_prompt: "使用 $character-to-ue，按我的参考图制作原创角色，交付 Blender 源文件和经过验证的 UE 角色资产。"
