@@ -1,4 +1,4 @@
 interface:
-  display_name: "角色建模与 UE 交付"
-  short_description: "从角色概念、雕刻和材质，到骨骼绑定、动作制作与 UE 实机验收"
-  default_prompt: "使用 $character-to-ue，按我的参考图制作原创角色，交付 Blender 源文件和经过验证的 UE 角色资产。"
+  display_name: "角色建模与 UE 实机验收"
+  short_description: "从角色设定、写实建模、服装毛发到动态形变、NPC 与 UE 实机验收"
+  default_prompt: "使用 $character-to-ue，依据当前参考和项目制作角色，按需求完成建模、绑定与实机检查，返修后附上同机位对比和未验证项。"

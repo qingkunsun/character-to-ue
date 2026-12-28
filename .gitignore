@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.blend*
+*.zip
+*.fbx
+.env*
+*.log
+reports/
